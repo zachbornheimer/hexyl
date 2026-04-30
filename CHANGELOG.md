@@ -3,6 +3,7 @@
 ## Changes
 
 - Mark fork builds with ` [zach fork]` in the help description.
+- Append ` [zach]` to the `--skip` help text (@zachbornheimer).
 
 # v0.17.0
 
